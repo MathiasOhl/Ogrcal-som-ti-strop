@@ -1,0 +1,5 @@
+D:/274763/Ogrcal-som-ti-strop/CV03/McBurka/out/build/x64-debug/CMakeFiles/edit_cache.dir
+D:/274763/Ogrcal-som-ti-strop/CV03/McBurka/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+D:/274763/Ogrcal-som-ti-strop/CV03/McBurka/out/build/x64-debug/McBurka/CMakeFiles/McBurka.dir
+D:/274763/Ogrcal-som-ti-strop/CV03/McBurka/out/build/x64-debug/McBurka/CMakeFiles/edit_cache.dir
+D:/274763/Ogrcal-som-ti-strop/CV03/McBurka/out/build/x64-debug/McBurka/CMakeFiles/rebuild_cache.dir

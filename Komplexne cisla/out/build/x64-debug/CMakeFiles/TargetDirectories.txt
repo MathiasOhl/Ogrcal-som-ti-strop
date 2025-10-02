@@ -1,0 +1,5 @@
+D:/274763/Ogrcal-som-ti-strop/CV03/Komplexne cisla/out/build/x64-debug/CMakeFiles/edit_cache.dir
+D:/274763/Ogrcal-som-ti-strop/CV03/Komplexne cisla/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+D:/274763/Ogrcal-som-ti-strop/CV03/Komplexne cisla/out/build/x64-debug/Komplexne cisla/CMakeFiles/CMakeTarget.dir
+D:/274763/Ogrcal-som-ti-strop/CV03/Komplexne cisla/out/build/x64-debug/Komplexne cisla/CMakeFiles/edit_cache.dir
+D:/274763/Ogrcal-som-ti-strop/CV03/Komplexne cisla/out/build/x64-debug/Komplexne cisla/CMakeFiles/rebuild_cache.dir
